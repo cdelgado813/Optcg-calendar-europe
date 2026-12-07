@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:23:41",
+ "actualizado": "2026-12-07T16:57:50",
  "eventos": {
   "72e6c660bc2c5e3784b2@optcg-calendario": {
    "uid": "72e6c660bc2c5e3784b2@optcg-calendario",
@@ -891,16 +891,6 @@
    "notas": "4th Anniversary Event (OP-18 Release Event)\nPeriodo: November 20 – December 17, 2026",
    "origen": "https://en.onepiece-cardgame.com/events/store-tournament-op18.html"
   },
-  "feea5811cc220df9f027@optcg-calendario": {
-   "uid": "feea5811cc220df9f027@optcg-calendario",
-   "titulo": "🏪 Heroines Battle: Heroines Battle Vol.2",
-   "inicio": "2026-11-06",
-   "fin": "2026-12-06",
-   "url": "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html",
-   "lugar": "",
-   "notas": "Heroines Battle Vol.2\nPeriodo: November 6 – December 6, 2026",
-   "origen": "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html"
-  },
   "85138b07aad7e989d0a1@optcg-calendario": {
    "uid": "85138b07aad7e989d0a1@optcg-calendario",
    "titulo": "🏪 Tienda: Store Tournament 2026 Vol. 4",
@@ -930,6 +920,16 @@
    "lugar": "",
    "notas": "Manga Barcelona 32 [2026]\nPeriodo: December 5 - 8, 2026",
    "origen": "https://en.onepiece-cardgame.com/events/02_560.html"
+  },
+  "feea5811cc220df9f027@optcg-calendario": {
+   "uid": "feea5811cc220df9f027@optcg-calendario",
+   "titulo": "🏪 Heroines Battle: Heroines Battle Vol.2",
+   "inicio": "2026-11-06",
+   "fin": "2026-12-06",
+   "url": "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html",
+   "lugar": "",
+   "notas": "Heroines Battle Vol.2\nPeriodo: November 6 – December 6, 2026",
+   "origen": "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html"
   },
   "f6883cb6739ddf40ce42@optcg-calendario": {
    "uid": "f6883cb6739ddf40ce42@optcg-calendario",
