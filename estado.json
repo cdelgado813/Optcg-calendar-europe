@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T20:51:18",
+ "actualizado": "2026-12-11T21:56:31",
  "eventos": {
   "72e6c660bc2c5e3784b2@optcg-calendario": {
    "uid": "72e6c660bc2c5e3784b2@optcg-calendario",
@@ -850,6 +850,16 @@
    "lugar": "",
    "notas": "Store Tournament 2027 Vol. 1\nPeriodo: January 1 – March 31, 2027",
    "origen": "https://en.onepiece-cardgame.com/events/02_597.html"
+  },
+  "ec519f535a995f74c5fb@optcg-calendario": {
+   "uid": "ec519f535a995f74c5fb@optcg-calendario",
+   "titulo": "🏪 Pirates Party: Pirates Party 2027 Vol. 1",
+   "inicio": "2027-01-01",
+   "fin": "2027-02-28",
+   "url": "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html",
+   "lugar": "",
+   "notas": "Pirates Party 2027 Vol. 1\nPeriodo: January 1 – February 28, 2027",
+   "origen": "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html"
   },
   "c5af71c54892b8a0138f@optcg-calendario": {
    "uid": "c5af71c54892b8a0138f@optcg-calendario",
