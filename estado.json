@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T10:45:20",
+ "actualizado": "2026-12-20T10:48:32",
  "eventos": {
   "72e6c660bc2c5e3784b2@optcg-calendario": {
    "uid": "72e6c660bc2c5e3784b2@optcg-calendario",
@@ -881,26 +881,6 @@
    "notas": "ST-37 & ST-38 Release Event\nPeriodo: December 18, 2026 – January 10, 2027",
    "origen": "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html"
   },
-  "b35d06468bdf890fe59b@optcg-calendario": {
-   "uid": "b35d06468bdf890fe59b@optcg-calendario",
-   "titulo": "🏪 Store Treasure Cup: Store Treasure Cup 2026 December",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-20",
-   "url": "https://en.onepiece-cardgame.com/events/02_553.html",
-   "lugar": "",
-   "notas": "Store Treasure Cup 2026 December\nPeriodo: December 4 – 20, 2026",
-   "origen": "https://en.onepiece-cardgame.com/events/02_553.html"
-  },
-  "ef91c18865c190374146@optcg-calendario": {
-   "uid": "ef91c18865c190374146@optcg-calendario",
-   "titulo": "📝 Inscripción: Store Treasure Cup 2026 December",
-   "inicio": "2026-11-20",
-   "fin": "2026-11-20",
-   "url": "https://en.onepiece-cardgame.com/events/02_553.html",
-   "lugar": "",
-   "notas": "User Application Period\n- November 20 at 7pm (GMT) ～",
-   "origen": "https://en.onepiece-cardgame.com/events/02_553.html"
-  },
   "85138b07aad7e989d0a1@optcg-calendario": {
    "uid": "85138b07aad7e989d0a1@optcg-calendario",
    "titulo": "🏪 Tienda: Store Tournament 2026 Vol. 4",
@@ -920,6 +900,26 @@
    "lugar": "",
    "notas": "Pirates Party 2026 Vol. 4\nPeriodo: November 1 – December 31, 2026",
    "origen": "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html"
+  },
+  "b35d06468bdf890fe59b@optcg-calendario": {
+   "uid": "b35d06468bdf890fe59b@optcg-calendario",
+   "titulo": "🏪 Store Treasure Cup: Store Treasure Cup 2026 December",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-20",
+   "url": "https://en.onepiece-cardgame.com/events/02_553.html",
+   "lugar": "",
+   "notas": "Store Treasure Cup 2026 December\nPeriodo: December 4 – 20, 2026",
+   "origen": "https://en.onepiece-cardgame.com/events/02_553.html"
+  },
+  "ef91c18865c190374146@optcg-calendario": {
+   "uid": "ef91c18865c190374146@optcg-calendario",
+   "titulo": "📝 Inscripción: Store Treasure Cup 2026 December",
+   "inicio": "2026-11-20",
+   "fin": "2026-11-20",
+   "url": "https://en.onepiece-cardgame.com/events/02_553.html",
+   "lugar": "",
+   "notas": "User Application Period\n- November 20 at 7pm (GMT) ～",
+   "origen": "https://en.onepiece-cardgame.com/events/02_553.html"
   },
   "4a16db529414d3975c46@optcg-calendario": {
    "uid": "4a16db529414d3975c46@optcg-calendario",
