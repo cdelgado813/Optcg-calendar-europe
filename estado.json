@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T12:48:47",
+ "actualizado": "2026-12-31T13:03:31",
  "eventos": {
   "72e6c660bc2c5e3784b2@optcg-calendario": {
    "uid": "72e6c660bc2c5e3784b2@optcg-calendario",
@@ -491,6 +491,86 @@
    "notas": "Championship 26-27 Finals Season 2 Side Event Matching Battle\nOrganiza: BCG Fest 26-27 LONDON\nSede: ",
    "origen": "https://en.onepiece-cardgame.com/events/Finals-2026s2-side.html"
   },
+  "0669681c47900fe109a7@optcg-calendario": {
+   "uid": "0669681c47900fe109a7@optcg-calendario",
+   "titulo": "🎪 BCG Fest: BANDAI CARD GAMES Fest 26-27 in LONDON",
+   "inicio": "2027-01-15",
+   "fin": "2027-01-17",
+   "url": "https://en.onepiece-cardgame.com/events/bcgfest26-27-london.html",
+   "lugar": "",
+   "notas": "BANDAI CARD GAMES Fest 26-27 in LONDON\nPeriodo: January 15-17, 2027",
+   "origen": "https://en.onepiece-cardgame.com/events/bcgfest26-27-london.html"
+  },
+  "d29a1917a0c95faa4fef@optcg-calendario": {
+   "uid": "d29a1917a0c95faa4fef@optcg-calendario",
+   "titulo": "🎪 BCG Fest: BANDAI CARD GAMES Fest 26-27 (fecha aprox.: mes)",
+   "inicio": "2026-10-01",
+   "fin": "2026-10-01",
+   "url": "https://en.onepiece-cardgame.com/events/bcgfest26-27.html",
+   "lugar": "",
+   "notas": "BANDAI CARD GAMES Fest 26-27\nPeriodo: October 2026 – Enjoy Bandai’s trading card game titles and connecting with fellow fans at “BANDAI CARD GAMES Fest”, a card game event featuring BANDAI CARD GAMES’ titles!",
+   "origen": "https://en.onepiece-cardgame.com/events/bcgfest26-27.html"
+  },
+  "7f3a6cf9550798897522@optcg-calendario": {
+   "uid": "7f3a6cf9550798897522@optcg-calendario",
+   "titulo": "🔥 Coliseum: Flame-Flame Fruit Coliseum (CS-International)",
+   "inicio": "2026-09-04",
+   "fin": "2026-09-04",
+   "url": "https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html",
+   "lugar": "",
+   "notas": "Flame-Flame Fruit Coliseum\nOrganiza: CS-International\nSede: ",
+   "origen": "https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html"
+  },
+  "80cdc330123edfa9ae1c@optcg-calendario": {
+   "uid": "80cdc330123edfa9ae1c@optcg-calendario",
+   "titulo": "📅 Evento: ONE PIECE CARD GAME NIKE Collaboration Tournament",
+   "inicio": "2027-02-01",
+   "fin": "2027-04-30",
+   "url": "https://en.onepiece-cardgame.com/events/02_573.html",
+   "lugar": "",
+   "notas": "ONE PIECE CARD GAME NIKE Collaboration Tournament\nPeriodo: February 1 – April 30, 2027",
+   "origen": "https://en.onepiece-cardgame.com/events/02_573.html"
+  },
+  "e4760462c4d1985c4da4@optcg-calendario": {
+   "uid": "e4760462c4d1985c4da4@optcg-calendario",
+   "titulo": "🏪 Evento de lanzamiento: EB-06 Release Event",
+   "inicio": "2027-01-29",
+   "fin": "2027-02-04",
+   "url": "https://en.onepiece-cardgame.com/events/store-tournament-eb06.html",
+   "lugar": "",
+   "notas": "EB-06 Release Event\nPeriodo: January 29 – February 4, 2027",
+   "origen": "https://en.onepiece-cardgame.com/events/store-tournament-eb06.html"
+  },
+  "c37658960cbdf7f318bb@optcg-calendario": {
+   "uid": "c37658960cbdf7f318bb@optcg-calendario",
+   "titulo": "🏪 Tienda: Store Tournament 2027 Vol. 1",
+   "inicio": "2027-01-01",
+   "fin": "2027-03-31",
+   "url": "https://en.onepiece-cardgame.com/events/02_597.html",
+   "lugar": "",
+   "notas": "Store Tournament 2027 Vol. 1\nPeriodo: January 1 – March 31, 2027",
+   "origen": "https://en.onepiece-cardgame.com/events/02_597.html"
+  },
+  "ec519f535a995f74c5fb@optcg-calendario": {
+   "uid": "ec519f535a995f74c5fb@optcg-calendario",
+   "titulo": "🏪 Pirates Party: Pirates Party 2027 Vol. 1",
+   "inicio": "2027-01-01",
+   "fin": "2027-02-28",
+   "url": "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html",
+   "lugar": "",
+   "notas": "Pirates Party 2027 Vol. 1\nPeriodo: January 1 – February 28, 2027",
+   "origen": "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html"
+  },
+  "c5af71c54892b8a0138f@optcg-calendario": {
+   "uid": "c5af71c54892b8a0138f@optcg-calendario",
+   "titulo": "🏪 Evento de lanzamiento: ST-37 & ST-38 Release Event",
+   "inicio": "2026-12-18",
+   "fin": "2027-01-10",
+   "url": "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html",
+   "lugar": "",
+   "notas": "ST-37 & ST-38 Release Event\nPeriodo: December 18, 2026 – January 10, 2027",
+   "origen": "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html"
+  },
   "29e0a6b0847fa02c6dba@optcg-calendario": {
    "uid": "29e0a6b0847fa02c6dba@optcg-calendario",
    "titulo": "🏆 Regional: Zagreb (Magic Omens)",
@@ -651,16 +731,6 @@
    "notas": "Player Application Period (Random Selection)\nEU September 4 at 5pm GMT +0 - September 14 at 5pm GMT +0",
    "origen": "https://en.onepiece-cardgame.com/events/storecs_october.html"
   },
-  "0669681c47900fe109a7@optcg-calendario": {
-   "uid": "0669681c47900fe109a7@optcg-calendario",
-   "titulo": "🎪 BCG Fest: BANDAI CARD GAMES Fest 26-27 in LONDON",
-   "inicio": "2027-01-15",
-   "fin": "2027-01-17",
-   "url": "https://en.onepiece-cardgame.com/events/bcgfest26-27-london.html",
-   "lugar": "",
-   "notas": "BANDAI CARD GAMES Fest 26-27 in LONDON\nPeriodo: January 15-17, 2027",
-   "origen": "https://en.onepiece-cardgame.com/events/bcgfest26-27-london.html"
-  },
   "1f97b9b45f9218efb85c@optcg-calendario": {
    "uid": "1f97b9b45f9218efb85c@optcg-calendario",
    "titulo": "💰 Treasure Cup: Munich (NoHEROES)",
@@ -700,16 +770,6 @@
    "lugar": "ExCel London Hall 1-11",
    "notas": "Treasure Cup December 2026\nOrganiza: CS-International\nSede: ExCel London Hall 1-11",
    "origen": "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html"
-  },
-  "d29a1917a0c95faa4fef@optcg-calendario": {
-   "uid": "d29a1917a0c95faa4fef@optcg-calendario",
-   "titulo": "🎪 BCG Fest: BANDAI CARD GAMES Fest 26-27 (fecha aprox.: mes)",
-   "inicio": "2026-10-01",
-   "fin": "2026-10-01",
-   "url": "https://en.onepiece-cardgame.com/events/bcgfest26-27.html",
-   "lugar": "",
-   "notas": "BANDAI CARD GAMES Fest 26-27\nPeriodo: October 2026 – Enjoy Bandai’s trading card game titles and connecting with fellow fans at “BANDAI CARD GAMES Fest”, a card game event featuring BANDAI CARD GAMES’ titles!",
-   "origen": "https://en.onepiece-cardgame.com/events/bcgfest26-27.html"
   },
   "8562fd11260b288aa7b5@optcg-calendario": {
    "uid": "8562fd11260b288aa7b5@optcg-calendario",
@@ -820,66 +880,6 @@
    "lugar": "PVA EXPO PRAHA, Beranových 667, 199 00 Praha 9, Czechia",
    "notas": "Treasure Cup August 2026\nOrganiza: Living Realms Ltd\nSede: PVA EXPO PRAHA, Beranových 667, 199 00 Praha 9, Czechia",
    "origen": "https://en.onepiece-cardgame.com/events/treasure-cup-august-2026.html"
-  },
-  "7f3a6cf9550798897522@optcg-calendario": {
-   "uid": "7f3a6cf9550798897522@optcg-calendario",
-   "titulo": "🔥 Coliseum: Flame-Flame Fruit Coliseum (CS-International)",
-   "inicio": "2026-09-04",
-   "fin": "2026-09-04",
-   "url": "https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html",
-   "lugar": "",
-   "notas": "Flame-Flame Fruit Coliseum\nOrganiza: CS-International\nSede: ",
-   "origen": "https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html"
-  },
-  "80cdc330123edfa9ae1c@optcg-calendario": {
-   "uid": "80cdc330123edfa9ae1c@optcg-calendario",
-   "titulo": "📅 Evento: ONE PIECE CARD GAME NIKE Collaboration Tournament",
-   "inicio": "2027-02-01",
-   "fin": "2027-04-30",
-   "url": "https://en.onepiece-cardgame.com/events/02_573.html",
-   "lugar": "",
-   "notas": "ONE PIECE CARD GAME NIKE Collaboration Tournament\nPeriodo: February 1 – April 30, 2027",
-   "origen": "https://en.onepiece-cardgame.com/events/02_573.html"
-  },
-  "e4760462c4d1985c4da4@optcg-calendario": {
-   "uid": "e4760462c4d1985c4da4@optcg-calendario",
-   "titulo": "🏪 Evento de lanzamiento: EB-06 Release Event",
-   "inicio": "2027-01-29",
-   "fin": "2027-02-04",
-   "url": "https://en.onepiece-cardgame.com/events/store-tournament-eb06.html",
-   "lugar": "",
-   "notas": "EB-06 Release Event\nPeriodo: January 29 – February 4, 2027",
-   "origen": "https://en.onepiece-cardgame.com/events/store-tournament-eb06.html"
-  },
-  "c37658960cbdf7f318bb@optcg-calendario": {
-   "uid": "c37658960cbdf7f318bb@optcg-calendario",
-   "titulo": "🏪 Tienda: Store Tournament 2027 Vol. 1",
-   "inicio": "2027-01-01",
-   "fin": "2027-03-31",
-   "url": "https://en.onepiece-cardgame.com/events/02_597.html",
-   "lugar": "",
-   "notas": "Store Tournament 2027 Vol. 1\nPeriodo: January 1 – March 31, 2027",
-   "origen": "https://en.onepiece-cardgame.com/events/02_597.html"
-  },
-  "ec519f535a995f74c5fb@optcg-calendario": {
-   "uid": "ec519f535a995f74c5fb@optcg-calendario",
-   "titulo": "🏪 Pirates Party: Pirates Party 2027 Vol. 1",
-   "inicio": "2027-01-01",
-   "fin": "2027-02-28",
-   "url": "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html",
-   "lugar": "",
-   "notas": "Pirates Party 2027 Vol. 1\nPeriodo: January 1 – February 28, 2027",
-   "origen": "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html"
-  },
-  "c5af71c54892b8a0138f@optcg-calendario": {
-   "uid": "c5af71c54892b8a0138f@optcg-calendario",
-   "titulo": "🏪 Evento de lanzamiento: ST-37 & ST-38 Release Event",
-   "inicio": "2026-12-18",
-   "fin": "2027-01-10",
-   "url": "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html",
-   "lugar": "",
-   "notas": "ST-37 & ST-38 Release Event\nPeriodo: December 18, 2026 – January 10, 2027",
-   "origen": "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html"
   },
   "85138b07aad7e989d0a1@optcg-calendario": {
    "uid": "85138b07aad7e989d0a1@optcg-calendario",
